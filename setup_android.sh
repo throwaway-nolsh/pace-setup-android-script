@@ -34,7 +34,7 @@ pkg update && pkg upgrade -y
 
 step '>> Dependencies werden installiert...'
 # pkg install python python-pip openmpi openmpi-static termux-exec openssh libandroid-execinfo clang
-pkg install -y python python-pip openmpi termux-exec openssh libandroid-execinfo clang
+pkg install -y python python-pip openmpi termux-exec openssh libandroid-execinfo clang htop
 
 step '>> OpenMPI und mpi4py wird mittels pip installiert/kompiliert...
 >> Das kann SEHR lange dauern, besonders auf alten Geräten, hab Geduld'
