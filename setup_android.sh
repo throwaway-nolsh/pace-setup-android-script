@@ -30,11 +30,11 @@ step '>> Nun bitte einen sinnvollen Mirror einstellen...' && sleep 4
 termux-change-repo
 
 step '>> Repositories und Pakete werden erneuert...'
-pkg update && pkg upgrade
+pkg update && pkg upgrade -y
 
 step '>> Dependencies werden installiert...'
 # pkg install python python-pip openmpi openmpi-static termux-exec openssh libandroid-execinfo clang
-DEBIAN_FRONTEND=noninteractive pkg install python python-pip openmpi termux-exec openssh libandroid-execinfo clang
+pkg install -y python python-pip openmpi termux-exec openssh libandroid-execinfo clang
 
 step '>> OpenMPI und mpi4py wird mittels pip installiert/kompiliert...
 >> Das kann SEHR lange dauern, besonders auf alten Geräten, hab Geduld'
