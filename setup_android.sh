@@ -32,13 +32,11 @@ termux-change-repo
 step '>> Repositories und Pakete werden erneuert...'
 pkg update && pkg upgrade -y
 
-step '>> Dependencies werden installiert...'
-# pkg install python python-pip openmpi openmpi-static termux-exec openssh libandroid-execinfo clang
-pkg install -y python python-pip openmpi termux-exec openssh libandroid-execinfo clang htop
-
-step '>> OpenMPI und mpi4py wird mittels pip installiert/kompiliert...
+step '>> Dependencies werden installiert...
 >> Das kann SEHR lange dauern, besonders auf alten Geräten, hab Geduld'
-pip install openmpi mpi4py==4.1.2 numpy==2.5.5 pillow==13.0.0
+# pkg install python python-pip openmpi openmpi-static termux-exec openssh libandroid-execinfo clang
+pkg install -y python python-pip openmpi termux-exec openssh libandroid-execinfo clang htop python-numpy python-pillow
+pip install openmpi mpi4py==4.1.2
 
 step '>> Ein Test der Installation wird ausgeführt...
 >> Das zu erwartende Ergebnis (Reihenfolge ist egal):
